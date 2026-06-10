@@ -72,10 +72,7 @@ class VenueListView extends StatelessWidget {
                 margin: const EdgeInsets.symmetric(vertical: 6),
                 child: ListTile(
                   leading: CircleAvatar(
-                    //chnage
                     backgroundColor: Colors.blue[100],
-                    //chnage
-
                     child: Icon(venue['type'] == 'Badminton' ? Icons.sports_tennis : Icons.sports_soccer, color: Colors.blue[900]),
                   ),
                   title: Text(venue['name'], style: const TextStyle(fontWeight: FontWeight.bold)),

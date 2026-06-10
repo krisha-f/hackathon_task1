@@ -34,6 +34,25 @@ class VenueDetailView extends StatelessWidget {
               }
             },
           )),
+
+          // Inside Scaffold body, after date selector, add:
+          Obx(() {
+            if (controller.isPollingActive.value) {
+              return Container(
+                color: Colors.green.withOpacity(0.1),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Icon(Icons.sync, size: 14, color: Colors.green),
+                    SizedBox(width: 4),
+                    Text("Live updates active", style: TextStyle(fontSize: 12)),
+                  ],
+                ),
+              );
+            } else {
+              return SizedBox.shrink();
+            }
+          }),
           const Divider(),
           // Reactive Slots Component State Switch
           Expanded(

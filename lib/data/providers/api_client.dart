@@ -22,5 +22,5 @@ class ApiClient extends GetConnect {
 }
 
 class AuthController extends GetxController {
-  var currentUserId = 'user_01'.obs; // Fast Switch Mock Authentication Hook
+  var currentUserId = 'user_01'.obs;
 }

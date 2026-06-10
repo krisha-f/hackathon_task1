@@ -1,9 +1,9 @@
 class Slot {
   final String id;
   final String venueId;
-  final String startTime; // e.g., "06:00 AM"
-  final String endTime;   // e.g., "07:00 AM"
-  final String date;      // YYYY-MM-DD
+  final String startTime;
+  final String endTime;
+  final String date;
   final bool isAvailable;
   final String? bookedBy;
 
@@ -29,6 +29,5 @@ class Slot {
     );
   }
 
-  // Helper to show time range in UI
   String get timeRange => "$startTime - $endTime";
 }

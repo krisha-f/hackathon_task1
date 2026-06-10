@@ -22,7 +22,6 @@ class QuickSlotApp extends StatelessWidget {
       title: 'QuickSlot',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        //chnage
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
         useMaterial3: true,
       ),
