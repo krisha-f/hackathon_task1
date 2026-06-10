@@ -112,6 +112,7 @@ class VenueController extends GetxController {
       );
       return false;
     } else {
+
       Get.snackbar('Error', response.body['error'] ?? 'Booking failed');
       return false;
     }

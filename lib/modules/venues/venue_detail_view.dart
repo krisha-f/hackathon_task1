@@ -14,6 +14,7 @@ class VenueDetailView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+
       appBar: AppBar(title: Text(venue['name'])),
       body: Column(
         children: [

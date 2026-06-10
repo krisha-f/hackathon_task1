@@ -56,6 +56,7 @@ class BookingsController extends GetxController {
     if (response.statusCode == 200) {
       Get.snackbar('Canceled', 'Booking removed.', snackPosition: SnackPosition.BOTTOM);
       fetchMyBookings();
+
     } else if (response.status.hasError) {
       Get.snackbar('Error', 'Cannot cancel – offline? Try again later.', snackPosition: SnackPosition.BOTTOM);
     } else {

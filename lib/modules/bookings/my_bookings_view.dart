@@ -9,6 +9,7 @@ class MyBookingsView extends StatelessWidget {
   Widget build(BuildContext context) {
     final BookingsController controller = Get.put(BookingsController());
 
+
     return Scaffold(
       appBar: AppBar(title: const Text('My Scheduled Slots')),
       body: Obx(() {

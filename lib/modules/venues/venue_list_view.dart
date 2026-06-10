@@ -14,6 +14,7 @@ class VenueListView extends StatelessWidget {
     final AuthController authController = Get.find<AuthController>();
 
     return Scaffold(
+
       appBar: AppBar(
         title: const Text('QuickSlot Venues'),
         actions: [

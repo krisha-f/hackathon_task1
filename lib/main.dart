@@ -13,6 +13,7 @@ void main() {
   runApp(const QuickSlotApp());
 }
 
+
 class QuickSlotApp extends StatelessWidget {
   const QuickSlotApp({super.key});
 
